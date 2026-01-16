@@ -11,7 +11,7 @@ const Dashboard = () => {
         <p
           style={{
             fontSize: "1.2rem",
-            color: "var(--muted-color)",
+            color: "var(--text-muted)",
             marginBottom: "2rem",
           }}
         >

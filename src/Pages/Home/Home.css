@@ -29,7 +29,7 @@
   font-weight: 700;
   margin-bottom: 1.5rem;
   letter-spacing: -2px;
-  text-shadow: 0 0 30px rgba(108, 92, 231, 0.8);
+  text-shadow: 0 0 30px rgba(255, 255, 255, 0.3);
   font-family: var(--font-heading);
 }
 
@@ -129,8 +129,8 @@
 .feature-icon {
   font-size: 3rem;
   margin-bottom: 1.5rem;
-  color: var(--secondary-color);
-  text-shadow: 0 0 15px rgba(0, 206, 201, 0.4);
+  color: var(--primary-color);
+  text-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
 }
 
 .feature-card h3 {
@@ -179,7 +179,7 @@
 /* Newsletter */
 .newsletter-section {
   background-color: var(--primary-color);
-  color: white;
+  color: #000000;
   padding: 5rem 2rem;
   text-align: center;
   margin-top: 4rem;
@@ -191,7 +191,7 @@
 }
 
 .newsletter-box h2 {
-  color: white;
+  color: #000000;
   margin-bottom: 1rem;
 }
 
@@ -212,7 +212,7 @@
 .newsletter-btn {
   padding: 1rem 2rem;
   border-radius: 50px;
-  background-color: var(--accent-color);
+  background-color: #000000;
   color: white;
   border: none;
   font-weight: bold;

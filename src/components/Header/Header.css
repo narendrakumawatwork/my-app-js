@@ -23,7 +23,7 @@
   font-size: 1.5rem;
   font-weight: 700;
   color: var(--text-main);
-  text-shadow: 0 0 10px rgba(108, 92, 231, 0.5); /* Neon glow */
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.2); 
   z-index: 1001; 
 }
 
@@ -49,8 +49,8 @@
 
 .nav-link:hover,
 .nav-link.active {
-  color: var(--secondary-color);
-  text-shadow: 0 0 8px rgba(0, 206, 201, 0.4);
+  color: var(--primary-color);
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.3);
 }
 
 .nav-link::after {
@@ -60,8 +60,8 @@
   left: 0;
   width: 0;
   height: 2px;
-  background: var(--secondary-color);
-  box-shadow: 0 0 8px var(--secondary-color);
+  background: var(--primary-color);
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
   transition: width 0.3s ease;
 }
 

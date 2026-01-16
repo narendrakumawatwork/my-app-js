@@ -12,7 +12,7 @@ const Gallery = () => {
           <h1>Our Design Gallery</h1>
           <p
             style={{
-              color: "var(--muted-color)",
+              color: "var(--text-muted)",
               maxWidth: "600px",
               margin: "0 auto",
             }}

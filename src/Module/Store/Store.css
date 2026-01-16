@@ -20,7 +20,7 @@
   color: white;
   font-size: 3.5rem;
   margin-bottom: 1rem;
-  text-shadow: 0 0 20px rgba(108, 92, 231, 0.6);
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
 }
 
 .product-grid {
@@ -50,7 +50,7 @@
 .product-image-container {
   height: 250px;
   overflow: hidden;
-  background: #20242c;
+  background: var(--bg-input);
   position: relative;
 }
 
@@ -91,10 +91,10 @@
 
 .product-price {
   font-size: 1.2rem;
-  color: var(--accent-color); /* Pink accent */
+  color: var(--primary-color); 
   font-weight: bold;
   margin-top: auto;
-  text-shadow: 0 0 10px rgba(253, 121, 168, 0.4);
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
 }
 
 .add-to-cart-btn {
@@ -112,5 +112,5 @@
 
 .add-to-cart-btn:hover {
   filter: brightness(1.1);
-  box-shadow: 0 0 20px rgba(108, 92, 231, 0.5);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
 }

@@ -6,17 +6,17 @@
 .article-content {
   max-width: 800px;
   margin: 0 auto;
-  background-color: var(--paper-color);
+  background-color: var(--bg-card);
   padding: 3rem;
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-sm);
-  border: 1px solid rgba(0,0,0,0.02);
+  border: 1px solid var(--border-color);
 }
 
 .article-header {
   margin-bottom: 2.5rem;
   padding-bottom: 2rem;
-  border-bottom: 1px solid rgba(0,0,0,0.05);
+  border-bottom: 1px solid var(--border-color);
 }
 
 .article-title {

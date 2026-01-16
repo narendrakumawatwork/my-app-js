@@ -77,8 +77,8 @@
 .modern-btn {
   width: 100%;
   padding: 1.1rem;
-  background-color: var(--primary-color);
-  color: white;
+  background: var(--primary-gradient);
+  color: #000000;
   border: none;
   border-radius: var(--radius-md);
   font-size: 1.1rem;
@@ -86,13 +86,13 @@
   cursor: pointer;
   transition: all 0.3s ease;
   margin-top: 1rem;
-  box-shadow: 0 4px 6px rgba(44, 62, 80, 0.2);
+  box-shadow: var(--shadow-sm);
 }
 
 .modern-btn:hover {
-  background-color: var(--secondary-color);
+  filter: brightness(0.9);
   transform: translateY(-2px);
-  box-shadow: 0 6px 15px rgba(44, 62, 80, 0.3);
+  box-shadow: var(--shadow-lg);
 }
 
 .auth-footer-modern {
